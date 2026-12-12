@@ -330,18 +330,16 @@ button {
   color: var(--text-on-dark);
 }
 
-.navbar__monogram {
-  width: 32px;
-  height: 32px;
-  border-radius: 6px;
-  background-color: var(--bg-dark-surface);
-  border: 1px solid var(--border-dark-strong);
-  display: grid;
-  place-items: center;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--accent-dark);
+.navbar__logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition: transform var(--t-fast) var(--ease-out);
+}
+
+.navbar__brand:hover .navbar__logo {
+  transform: translateY(-1px);
 }
 
 .navbar__loc {

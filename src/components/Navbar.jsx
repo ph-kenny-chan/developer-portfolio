@@ -61,9 +61,14 @@ const Navbar = ({ onOpenAssistant, onMobileMenuChange }) => {
             className="navbar__brand"
             onClick={() => setMobileOpen(false)}
           >
-            <span className="navbar__monogram" aria-hidden="true">
-              {profile.shortName}
-            </span>
+            <img
+              src="/favicon.svg"
+              alt=""
+              width="34"
+              height="34"
+              className="navbar__logo"
+              aria-hidden="true"
+            />
             <span>{profile.name}</span>
             <span className="navbar__loc">{profile.location}</span>
           </a>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kenny Chan KC Monogram">
+  <defs>
+    <linearGradient id="kc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1e23" />
+      <stop offset="100%" stop-color="#111214" />
+    </linearGradient>
+    <linearGradient id="kc-emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45cf9b" />
+      <stop offset="100%" stop-color="#279b70" />
+    </linearGradient>
+  </defs>
+
+  <!-- Architectural dark squircle container -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#kc-bg)" stroke="#2e333b" stroke-width="1.5" />
+
+  <g transform="translate(-0.9 0)">
+    <!-- Geometric K (Warm Alabaster) -->
+    <rect x="11" y="17" width="5.8" height="30" rx="1.4" fill="#f2eee6" />
+    <path
+      d="M16.4 30.2 L25.2 17 L31.6 17 L21.8 32 L31.8 47 L25.4 47 L16.4 33.6 Z"
+      fill="#f2eee6"
+    />
+
+    <!-- Interlocking Geometric C (Refined Emerald) -->
+    <path
+      d="M52.2 22.8 A12.2 12.2 0 1 0 52.2 41.2"
+      fill="none"
+      stroke="url(#kc-emerald)"
+      stroke-width="5.8"
+      stroke-linecap="round"
+    />
+  </g>
+</svg>
