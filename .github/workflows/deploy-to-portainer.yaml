@@ -42,3 +42,13 @@ jobs:
           file: docker-compose.yaml # Now in your repo
           pull: true
           prune: true
+
+      - name: Prune dangling images in Portainer
+        env:
+          PORTAINER_URL: ${{ secrets.PORTAINER_URL }}
+          PORTAINER_TOKEN: ${{ secrets.PORTAINER_TOKEN }}
+        run: |
+          PORTAINER_BASE="${PORTAINER_URL%/}"
+          curl -skf -X POST \
+            -H "X-API-Key: ${PORTAINER_TOKEN}" \
+            "${PORTAINER_BASE}/api/endpoints/2/docker/images/prune?filters=%7B%22dangling%22%3A%5B%22true%22%5D%7D"
