@@ -154,13 +154,11 @@ const Navbar = ({ onOpenAssistant, onMobileMenuChange }) => {
                 Ask AI About Kenny
               </button>
               <a
-                href={profile.cvUrl}
-                target="_blank"
-                rel="noreferrer"
+                href="#contact"
                 className="btn btn-secondary-dark"
                 onClick={() => setMobileOpen(false)}
               >
-                Download CV (PDF)
+                Get in Touch
               </a>
             </div>
           </motion.div>

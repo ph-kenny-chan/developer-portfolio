@@ -80,7 +80,7 @@ const KNOWLEDGE_BASE = [
       'This site itself is a live demonstration of Kenny’s AI-assisted engineering: he modernized a legacy forked template into a lightweight custom React + Vite + Vanilla CSS static SPA while preserving zero-config Docker + GHCR + Portainer deployment.',
     bullets: [
       'Removed 13 heavy Three.js WebGL canvases and unused template bloat for instant static loading.',
-      'Centralized all career, project, and education data from CV_Kenny_Chan.pdf into a single source of truth.',
+      'Centralized all career, project, and education data into a single structured source of truth.',
       'Added this deterministic client-side Q&A assistant—grounded in verified CV data with zero backend servers or API keys.',
     ],
     sources: [
@@ -420,11 +420,11 @@ const KNOWLEDGE_BASE = [
     ],
     phrases: ['how to contact', 'get in touch', 'download cv', 'hire kenny'],
     answer:
-      'You can reach Kenny directly by email, LinkedIn, GitHub, or through the contact form at the bottom of this portfolio—and download his full CV PDF anytime.',
+      'You can reach Kenny directly by email, LinkedIn, GitHub, or through the contact form at the bottom of this portfolio. His full CV is available upon request.',
     bullets: [
       'Email: kennychan1225@gmail.com',
       'LinkedIn: linkedin.com/in/kennychanph · GitHub: github.com/ph-kenny-chan',
-      'Full Resume: Click "Download CV" in the Hero, Experience, or Contact sections.',
+      'Full CV: Available upon request via the Contact section or direct email.',
     ],
     sources: [{ label: 'Contact Section', sectionId: 'contact' }],
     followUps: [

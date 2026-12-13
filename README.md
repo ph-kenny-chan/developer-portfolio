@@ -8,7 +8,7 @@ Rewritten from a legacy forked template into a bespoke, lightweight static SPA d
 
 - **Editorial Dark & Warm Neutral Design System**: Built with pure Vanilla CSS custom properties—zero Tailwind or WebGL bloat.
 - **AI-Driven Engineering Showcase**: Interactive 5-stage AI-assisted SDLC workflow (Spec & Architecture → Context & System Design → Agentic Implementation → QA & Verification → CI/CD) plus a transparent breakdown of how this portfolio was rebuilt.
-- **Client-Side "Ask About Kenny" Assistant**: Grounded Q&A drawer powered by a deterministic local knowledge engine synced with `CV_Kenny_Chan.pdf`—100% static with zero backend servers or API keys.
+- **Client-Side "Ask About Kenny" Assistant**: Grounded Q&A drawer powered by a deterministic local knowledge engine—100% static with zero backend servers or API keys.
 - **Filterable Case Studies & Career Track**: Detailed breakdowns for Pocket Trader (10+ country PSP integration & 4-month web revamp), HKT Flexi, and Quality HealthCare TPA backoffice & reporting systems.
 - **Zero-Change Static Deployment**: Builds cleanly to `dist/` for the existing `Dockerfile` + GitHub Actions → GHCR → Portainer pipeline.
 

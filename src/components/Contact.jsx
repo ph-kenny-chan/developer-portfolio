@@ -6,7 +6,6 @@ import {
   ArrowUp,
   ArrowUpRight,
   CheckCircle2,
-  Download,
   Github,
   Globe,
   Linkedin,
@@ -104,13 +103,6 @@ const Contact = () => {
       value: 'kennyphchan.me',
       href: profile.website,
       icon: Globe,
-      external: true,
-    },
-    {
-      label: 'Resume',
-      value: 'Download CV_Kenny_Chan.pdf',
-      href: profile.cvUrl,
-      icon: Download,
       external: true,
     },
   ];

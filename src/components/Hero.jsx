@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import {
   ArrowDownRight,
-  Download,
   Github,
   Linkedin,
   Mail,
@@ -45,14 +44,12 @@ const Hero = ({ onOpenAssistant }) => {
             </button>
 
             <a
-              href={profile.cvUrl}
-              id="hero-download-cv"
-              target="_blank"
-              rel="noreferrer"
+              href="#contact"
+              id="hero-contact"
               className="btn btn-ghost-dark"
             >
-              <Download size={16} />
-              Download CV
+              <Mail size={16} />
+              Get in Touch
             </a>
           </div>
 

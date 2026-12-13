@@ -1,5 +1,4 @@
 import {
-  myCv,
   ptApp,
   ptMarketingSite,
   hktFlexi,
@@ -22,7 +21,6 @@ export const profile = {
   website: 'https://kennyphchan.me',
   github: 'https://github.com/ph-kenny-chan',
   linkedin: 'https://www.linkedin.com/in/kennychanph',
-  cvUrl: myCv,
   emailJs: {
     serviceId: 'service_bwor7fw',
     templateId: 'template_1',

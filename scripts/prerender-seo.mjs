@@ -123,7 +123,6 @@ const renderSeoSnapshot = () => {
     <p>Email: <a href="mailto:${escapeHtml(profile.email)}">${escapeHtml(profile.email)}</a></p>
     <p>GitHub: <a href="${escapeHtml(profile.github)}">${escapeHtml(profile.github)}</a></p>
     <p>LinkedIn: <a href="${escapeHtml(profile.linkedin)}">${escapeHtml(profile.linkedin)}</a></p>
-    <p>Resume: <a href="${escapeHtml(profile.cvUrl)}">Download CV (PDF)</a></p>
   </section>
 </main>`.trim();
 };

@@ -1,10 +1,9 @@
 import { motion } from 'framer-motion';
-import { Download } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import {
   education,
   earlierRoles,
   experiences,
-  profile,
 } from '../data/portfolioData';
 
 const Experience = () => {
@@ -20,14 +19,12 @@ const Experience = () => {
           </div>
 
           <a
-            href={profile.cvUrl}
-            id="experience-download-cv"
-            target="_blank"
-            rel="noreferrer"
+            href="#contact"
+            id="experience-request-cv"
             className="btn btn-secondary-light"
           >
-            <Download size={16} />
-            Download Full CV (PDF)
+            <Mail size={16} />
+            Request Full CV
           </a>
         </div>
 
