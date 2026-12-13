@@ -1,11 +1,18 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, CheckCircle2, ExternalLink, X } from 'lucide-react';
+import {
+  ArrowUpRight,
+  CheckCircle2,
+  ExternalLink,
+  Github,
+  X,
+} from 'lucide-react';
 import { projects } from '../data/portfolioData';
 
 const CATEGORIES = [
   'All',
+  'Live Demo',
   'FinTech & Payments',
   'Healthcare & Enterprise',
   'Web & CMS',
@@ -196,9 +203,9 @@ const Projects = () => {
       <div className="container">
         <div className="projects__top">
           <div>
-            <span className="eyebrow">03 / Selected Case Studies</span>
+            <span className="eyebrow">03 / Live Demo &amp; Case Studies</span>
             <h2 className="section-heading">
-              Production systems delivered across FinTech &amp; Enterprise.
+              Live demos and production systems across FinTech &amp; Enterprise.
             </h2>
           </div>
 
@@ -229,7 +236,9 @@ const Projects = () => {
           {filteredProjects.map((project, index) => (
             <motion.article
               key={project.id}
-              className="project-card"
+              className={`project-card ${
+                project.isFeaturedDemo ? 'project-card--featured' : ''
+              }`}
               layout
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -250,7 +259,11 @@ const Projects = () => {
 
               <div className="project-card__body">
                 <div className="project-card__meta">
-                  <span>{project.category}</span>
+                  <span>
+                    {project.isFeaturedDemo
+                      ? 'Featured Live Demo'
+                      : project.category}
+                  </span>
                   <span className="project-card__period">{project.period}</span>
                 </div>
 
@@ -269,29 +282,61 @@ const Projects = () => {
                 </div>
 
                 <div className="project-card__actions">
-                  <button
-                    type="button"
-                    id={`open-case-study-${project.id}`}
-                    className="project-card__btn"
-                    onClick={() => setActiveProject(project)}
-                  >
-                    Read Case Study
-                    <ArrowUpRight size={16} />
-                  </button>
+                  <div className="project-card__action-group">
+                    {project.isFeaturedDemo && project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        id={`launch-demo-${project.id}`}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-primary btn-sm"
+                      >
+                        Launch Live Demo
+                        <ExternalLink size={14} />
+                      </a>
+                    )}
 
-                  {project.liveUrl ? (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="project-card__ext"
+                    <button
+                      type="button"
+                      id={`open-case-study-${project.id}`}
+                      className="project-card__btn"
+                      onClick={() => setActiveProject(project)}
                     >
-                      Live Site
-                      <ExternalLink size={14} />
-                    </a>
-                  ) : (
-                    <span className="project-card__ext">Private Enterprise</span>
-                  )}
+                      Read Case Study
+                      <ArrowUpRight size={16} />
+                    </button>
+                  </div>
+
+                  <div className="project-card__action-group">
+                    {project.repoUrl && (
+                      <a
+                        href={project.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="project-card__ext"
+                      >
+                        <Github size={14} />
+                        Source
+                      </a>
+                    )}
+
+                    {!project.isFeaturedDemo &&
+                      (project.liveUrl ? (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="project-card__ext"
+                        >
+                          Live Site
+                          <ExternalLink size={14} />
+                        </a>
+                      ) : (
+                        <span className="project-card__ext">
+                          Private Enterprise
+                        </span>
+                      ))}
+                  </div>
                 </div>
               </div>
             </motion.article>
@@ -408,17 +453,32 @@ const Projects = () => {
                       </div>
                     </div>
 
-                    {activeProject.liveUrl && (
-                      <div>
-                        <a
-                          href={activeProject.liveUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="btn btn-primary"
-                        >
-                          Visit Live Application
-                          <ExternalLink size={15} />
-                        </a>
+                    {(activeProject.liveUrl || activeProject.repoUrl) && (
+                      <div className="project-card__action-group">
+                        {activeProject.liveUrl && (
+                          <a
+                            href={activeProject.liveUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="btn btn-primary"
+                          >
+                            {activeProject.isFeaturedDemo
+                              ? 'Launch Live Demo'
+                              : 'Visit Live Application'}
+                            <ExternalLink size={15} />
+                          </a>
+                        )}
+                        {activeProject.repoUrl && (
+                          <a
+                            href={activeProject.repoUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="btn btn-secondary-light"
+                          >
+                            <Github size={15} />
+                            View Source on GitHub
+                          </a>
+                        )}
                       </div>
                     )}
                   </div>

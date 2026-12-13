@@ -1,4 +1,5 @@
 import {
+  footballish,
   ptApp,
   ptMarketingSite,
   hktFlexi,
@@ -257,6 +258,39 @@ export const metaCaseStudy = {
 };
 
 export const projects = [
+  {
+    id: 'footballish-live-demo',
+    title: 'Football-ish — Corner & Matchup Trend Intelligence',
+    shortTitle: 'Football-ish Live Demo',
+    category: 'Live Demo',
+    isFeaturedDemo: true,
+    period: 'Live Personal Project',
+    company: 'AI-Assisted Full-Stack Build',
+    role: 'Creator & Full-Stack Engineer',
+    image: footballish,
+    liveUrl: 'https://footballish.kennyphchan.me',
+    repoUrl: 'https://github.com/ph-kenny-chan/football-ish',
+    summary:
+      'A live football analytics web app that scrapes match boxscores and minute-by-minute corner logs into PostgreSQL, runs statistical half-time regime and game-state analysis, and surfaces interactive matchup insights and club trends.',
+    problem:
+      'Standard football stat sites only show raw full-time totals, making it difficult to spot half-time corner momentum shifts, trailing-team “chaser” surges, or minute-window patterns across leagues.',
+    solution:
+      'Built an end-to-end TypeScript pipeline combining an automated ESPN boxscore & play-by-play scraper, a statistical analytics service (1H→2H regime matrices, Pearson correlation, 15-minute timing windows, H2H projections), and a Next.js dashboard backed by AWS Aurora PostgreSQL (IAM Auth) and Docker/Portainer CI/CD.',
+    impact: [
+      'Live interactive demo tracking 140+ matches, 1,400+ minute-level corner events, and 30 clubs across multiple seasons',
+      'Surfaces auto-mined trend signals, Half-Time Corner Lab matrices, custom Head-to-Head Analyzer, and club timing profiles',
+      'Demonstrates full-stack AI-assisted delivery from automated data ingestion and SQL analytics to containerized production deployment',
+    ],
+    stack: [
+      'Next.js',
+      'TypeScript',
+      'Node.js',
+      'PostgreSQL',
+      'AWS Aurora (IAM)',
+      'REST API',
+      'Docker & Portainer',
+    ],
+  },
   {
     id: 'pocket-trader-platform',
     title: 'Pocket Trader — Social Forex Platform & Global Payments',

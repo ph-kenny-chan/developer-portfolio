@@ -1,12 +1,54 @@
 export const initialSuggestedPrompts = [
+  'Tell me about the Football-ish live demo',
   'How does Kenny use AI to build software?',
   'Tell me about his current role at Quality HealthCare',
   'What is his payment gateway & FinTech experience?',
   'Summarize his full tech stack',
-  'How was this portfolio rebuilt?',
 ];
 
 const KNOWLEDGE_BASE = [
+  {
+    id: 'footballish-demo',
+    title: 'Football-ish — Live Full-Stack Analytics Demo',
+    keywords: [
+      'footballish',
+      'football',
+      'demo',
+      'live',
+      'corner',
+      'corners',
+      'matchup',
+      'premier',
+      'league',
+      'scraper',
+      'analytics',
+      'sports',
+      'aurora',
+      'personal',
+      'side',
+      'h2h',
+    ],
+    phrases: [
+      'football-ish',
+      'footballish',
+      'live demo',
+      'personal project',
+      'side project',
+      'football app',
+    ],
+    answer:
+      'Football-ish (footballish.kennyphchan.me) is Kenny’s live, AI-assisted full-stack football analytics demo that turns match boxscores and minute-by-minute corner logs into half-time trend intelligence and head-to-head matchup insights.',
+    bullets: [
+      'Live App: https://footballish.kennyphchan.me · Source: github.com/ph-kenny-chan/football-ish.',
+      'Data & Analytics: Automated ESPN boxscore/corner scraper into AWS Aurora PostgreSQL (IAM Auth), powering Half-Time Corner Regime matrices, trailing-team “Chaser Effect” signals, 15-minute timing windows, and an H2H Analyzer.',
+      'Stack: Next.js, TypeScript, Node.js, PostgreSQL, AWS Aurora, and Docker/Portainer CI/CD.',
+    ],
+    sources: [{ label: 'Football-ish Live Demo', sectionId: 'projects' }],
+    followUps: [
+      'How does Kenny use AI to build software?',
+      'What is his payment gateway & FinTech experience?',
+    ],
+  },
   {
     id: 'ai-workflow',
     title: 'AI-Assisted Software Engineering',

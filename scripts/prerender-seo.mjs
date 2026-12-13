@@ -40,6 +40,7 @@ const renderSeoSnapshot = () => {
         <p>${escapeHtml(project.summary)}</p>
         <ul>${project.impact.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
         <p>Technologies: ${escapeHtml(project.stack.join(', '))}</p>
+        ${project.liveUrl ? `<p>Live Demo: <a href="${escapeHtml(project.liveUrl)}">${escapeHtml(project.liveUrl)}</a></p>` : ''}
       </article>`
     )
     .join('');
